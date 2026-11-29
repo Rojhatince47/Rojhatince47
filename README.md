@@ -27,7 +27,7 @@ apiVersion: profile/v1
 kind: Engineer
 metadata:
   name: Rojhat İnce
-  education: Computer Engineering @ Erzurum Technical University (2023–2027)
+  education: Computer Engineering @ Erzurum Technical University
   focus: [DevOps, Platform Engineering, DevSecOps, Security Testing]
 spec:
   summary: >
